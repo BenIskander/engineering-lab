@@ -4,6 +4,6 @@ Verified improvements to open-source developer tools. OpenAI Codex generated the
 
 | Date | Project | Observable result | Code |
 | --- | --- | --- | --- |
-| 2026-12-15 | [CodePact](2026-12-15-codepact/README.md) | The analyzer catches a duplicate error code behind a spaced Rust attribute and identifies line 5. | [Commit and regression test](https://github.com/HabibSheeblaawy/codepact-core/commit/d511bb9af3d44a8bf497769840c49da1b1385dc5) · [Patch](2026-12-15-codepact/spaced-attributes.patch) |
+| 2026-12-15 | [CodePact](2026-12-15-codepact/README.md) | The analyzer catches a duplicate error code behind a spaced Rust attribute and identifies line 5. | [Commit and regression test](https://github.com/BenIskander/codepact-core/commit/d511bb9af3d44a8bf497769840c49da1b1385dc5) · [Patch](2026-12-15-codepact/spaced-attributes.patch) |
 
 Entries describe independent work. Upstream adoption is a separate decision by each project.
